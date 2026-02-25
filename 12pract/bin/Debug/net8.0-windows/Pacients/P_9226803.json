@@ -1,0 +1,85 @@
+{
+  "id": "9226803",
+  "lastName": "\u041E\u0410\u0428",
+  "name": "\u0430\u0443\u0446",
+  "middleName": "\u0430\u0443\u0446",
+  "birthday": "09.04.2009",
+  "phoneNumber": "89826644354",
+  "appointmentStories": [
+    {
+      "date": "23.12.2025",
+      "doctorId": "67326",
+      "diagnosis": "\u041F\u0441\u0438\u0445\u0438\u0447\u0435\u0441\u043A\u043E\u0435 \u0440\u0430\u0441\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u043E"
+    },
+    {
+      "date": "25.12.2025",
+      "doctorId": "67326",
+      "diagnosis": "fwe",
+      "recommendations": "f3ef43fre3re"
+    },
+    {
+      "date": "25.12.2025",
+      "doctorId": "62045",
+      "diagnosis": "fwrert",
+      "recommendations": "frvtgrev"
+    },
+    {
+      "date": "25.12.2025",
+      "doctorId": "62045",
+      "diagnosis": "ve",
+      "recommendations": "wfergergerg"
+    },
+    {
+      "date": "25.12.2025",
+      "doctorId": "62045",
+      "diagnosis": "dwefrgrtgewfqdwefrg",
+      "recommendations": "qfewrthnymhregwfdqas"
+    },
+    {
+      "date": "25.12.2025",
+      "doctorId": "62045",
+      "diagnosis": "dwfegtrhytgewfqd",
+      "recommendations": "gtegwfdq"
+    },
+    {
+      "date": "06.12.2025",
+      "doctorId": "62045",
+      "diagnosis": "fwre",
+      "recommendations": "fer"
+    },
+    {
+      "date": "25.12.2025",
+      "doctorId": "62045",
+      "diagnosis": "freferfe",
+      "recommendations": "weferfefr"
+    },
+    {
+      "date": "09.01.2026",
+      "doctorId": "62045",
+      "diagnosis": "\u043F\u0447\u043F\u0447\u043F\u0447\u043F",
+      "recommendations": "\u043D\u043E\u0441\u0438\u0442\u044C \u043F\u043B\u0430\u0442\u043E\u043A"
+    },
+    {
+      "date": "29.01.2026",
+      "doctorId": "62045",
+      "diagnosis": "\u0430\u0446\u0443\u0430\u0446",
+      "recommendations": "\u0430\u0443\u0446\u0430\u0446\u0443"
+    },
+    {
+      "date": "29.01.2026",
+      "doctorId": "62045",
+      "diagnosis": "\u0435",
+      "recommendations": "\u0435"
+    },
+    {
+      "date": "10.01.2026",
+      "doctorId": "62045",
+      "diagnosis": "tgrt",
+      "recommendations": "grt"
+    }
+  ],
+  "lastAppointment": "25.12.2025",
+  "lastDoctorId": "62045",
+  "diagnosis": "freferfe",
+  "recomendations": "weferfefr"
+}

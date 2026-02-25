@@ -1,0 +1,22 @@
+{
+  "id": "14970562",
+  "lastName": "436",
+  "name": "\u043F",
+  "middleName": "\u0430",
+  "birthday": "14.01.2026",
+  "phoneNumber": "1",
+  "appointmentStories": [
+    {
+      "date": "17.02.2026",
+      "doctorId": "62045",
+      "diagnosis": "gfgfgf",
+      "recommendations": "gfgfgfgfgf"
+    },
+    {
+      "date": "19.02.2026",
+      "doctorId": "62045",
+      "diagnosis": "\u0430\u0446\u0443\u0430\u0446\u0443",
+      "recommendations": "\u0430\u0443\u0446\u0430\u0443\u0446"
+    }
+  ]
+}

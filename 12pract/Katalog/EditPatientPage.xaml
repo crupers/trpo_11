@@ -1,0 +1,59 @@
+﻿<Page x:Class="_12pract.Katalog.EditPatientPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:_12pract.Katalog"
+      mc:Ignorable="d" 
+      d:DesignHeight="520" d:DesignWidth="850"
+      Title="EditPatientPage"
+          Background="{DynamicResource BackgroundColor}"
+      >
+
+    <Grid Style="{StaticResource MainGrid}" Background="{DynamicResource WindowBackground}">
+        <Border Style="{StaticResource MainContainer}">
+            <StackPanel>
+                <TextBlock Text="Редактирование пациента" Style="{StaticResource HeaderText}"/>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                   
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="ID пациента:" Style="{StaticResource FormLabel}"/>
+                    <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding CurrentPatient.Id, Mode=OneWay}"/>
+
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Фамилия:" Style="{StaticResource FormLabel}"/>
+                    <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding EditedPatient.LastName, UpdateSourceTrigger=PropertyChanged}"/>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Имя:" Style="{StaticResource FormLabel}"/>
+                    <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding EditedPatient.Name, UpdateSourceTrigger=PropertyChanged}"/>
+
+                    <TextBlock Grid.Row="3" Grid.Column="0" Text="Отчество:" Style="{StaticResource FormLabel}"/>
+                    <TextBox Grid.Row="3" Grid.Column="1" Text="{Binding EditedPatient.MiddleName, UpdateSourceTrigger=PropertyChanged}"/>
+
+                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Дата рождения:" Style="{StaticResource FormLabel}"/>
+                    <DatePicker Grid.Row="4" Grid.Column="1" SelectedDate="{Binding BirthDate, UpdateSourceTrigger=PropertyChanged}"/>
+
+                    <TextBlock Grid.Row="5" Grid.Column="0" Text="Телефон:" Style="{StaticResource FormLabel}"/>
+                    <TextBox Grid.Row="5" Grid.Column="1" Text="{Binding EditedPatient.PhoneNumber, UpdateSourceTrigger=PropertyChanged}"/>
+                </Grid>
+
+                <StackPanel Style="{StaticResource ButtonPanel}">
+                    <Button Content="Сохранить" Style="{StaticResource PrimaryButton}" Click="SaveButton_Click"/>
+                    <Button Content="Отмена" Style="{StaticResource SecondaryButton}" Click="CancelButton_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

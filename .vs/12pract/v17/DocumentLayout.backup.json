@@ -1,0 +1,605 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\editpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\editpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\editpatientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\editpatientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\appointmentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\appointmentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\zelen\\AppData\\Local\\Temp\\.vsdbgsrc\\1b77cb146b3dc6f60ca3b7de619b68fc3904b4f03155b255fa425d7d7bd36ae9\\PropertyPathWorker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\appointmentpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\appointmentpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\appoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\appoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\datehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\datehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\numberhelp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\numberhelp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\age.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\age.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\booltobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\booltobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\booltovisibilityconverter .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\booltovisibilityconverter .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\bin\\Debug\\net8.0-windows\\12pract.dll.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:12pract\\bin\\Debug\\net8.0-windows\\12pract.dll.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\doctormainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\doctormainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\doctormainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\doctormainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\createpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\createpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\createpatientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\createpatientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\katalog\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\katalog\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|c:\\users\\zelen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0442\u0440\u043F\u043E\\12pract\\12pract\\12pract.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BA8D4C90-9C7B-4830-A07D-CCDB9950D156}|12pract\\12pract.csproj|solutionrelative:12pract\\12pract.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Appoint.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Appoint.cs",
+              "RelativeDocumentMoniker": "12pract\\Appoint.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Appoint.cs",
+              "RelativeToolTip": "12pract\\Appoint.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBkAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:49:53.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\App.xaml.cs",
+              "RelativeDocumentMoniker": "12pract\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\App.xaml.cs",
+              "RelativeToolTip": "12pract\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:49:16.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "age.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\age.cs",
+              "RelativeDocumentMoniker": "12pract\\age.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\age.cs",
+              "RelativeToolTip": "12pract\\age.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:48:49.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ThemeHelper.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\ThemeHelper.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\ThemeHelper.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\ThemeHelper.cs",
+              "RelativeToolTip": "12pract\\Katalog\\ThemeHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:48:39.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NumberHelp.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\NumberHelp.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\NumberHelp.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\NumberHelp.cs",
+              "RelativeToolTip": "12pract\\Katalog\\NumberHelp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:48:20.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DateHelper.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\DateHelper.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\DateHelper.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\DateHelper.cs",
+              "RelativeToolTip": "12pract\\Katalog\\DateHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:45:32.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\AppointmentPage.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\AppointmentPage.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\AppointmentPage.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\AppointmentPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:44:59.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditPatientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\EditPatientPage.xaml.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\EditPatientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\EditPatientPage.xaml.cs",
+              "RelativeToolTip": "12pract\\Katalog\\EditPatientPage.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:53:37.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditPatientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\EditPatientPage.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\EditPatientPage.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\EditPatientPage.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\EditPatientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:47:48.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "12pract\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\AssemblyInfo.cs",
+              "RelativeToolTip": "12pract\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:49:58.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BoolToBrushConverter.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\BoolToBrushConverter.cs",
+              "RelativeDocumentMoniker": "12pract\\BoolToBrushConverter.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\BoolToBrushConverter.cs",
+              "RelativeToolTip": "12pract\\BoolToBrushConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:50:06.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Doctor.cs",
+              "RelativeDocumentMoniker": "12pract\\Doctor.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Doctor.cs",
+              "RelativeToolTip": "12pract\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:50:22.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PropertyPathWorker.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\AppData\\Local\\Temp\\.vsdbgsrc\\1b77cb146b3dc6f60ca3b7de619b68fc3904b4f03155b255fa425d7d7bd36ae9\\PropertyPathWorker.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\1b77cb146b3dc6f60ca3b7de619b68fc3904b4f03155b255fa425d7d7bd36ae9\\PropertyPathWorker.cs",
+              "ToolTip": "C:\\Users\\zelen\\AppData\\Local\\Temp\\.vsdbgsrc\\1b77cb146b3dc6f60ca3b7de619b68fc3904b4f03155b255fa425d7d7bd36ae9\\PropertyPathWorker.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\1b77cb146b3dc6f60ca3b7de619b68fc3904b4f03155b255fa425d7d7bd36ae9\\PropertyPathWorker.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAJ4EAAAAAAAAAAAlwKoEAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:49:17.139Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppointmentPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\AppointmentPage.xaml.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\AppointmentPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\AppointmentPage.xaml.cs",
+              "RelativeToolTip": "12pract\\Katalog\\AppointmentPage.xaml.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAswBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:45:45.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Pacient.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Pacient.cs",
+              "RelativeDocumentMoniker": "12pract\\Pacient.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Pacient.cs",
+              "RelativeToolTip": "12pract\\Pacient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:50:57.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BoolToVisibilityConverter .cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\BoolToVisibilityConverter .cs",
+              "RelativeDocumentMoniker": "12pract\\BoolToVisibilityConverter .cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\BoolToVisibilityConverter .cs",
+              "RelativeToolTip": "12pract\\BoolToVisibilityConverter .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:50:18.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Settings.cs",
+              "RelativeDocumentMoniker": "12pract\\Settings.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Settings.cs",
+              "RelativeToolTip": "12pract\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T19:14:47.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ThemeHelper.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\ThemeHelper.cs",
+              "RelativeDocumentMoniker": "12pract\\ThemeHelper.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\ThemeHelper.cs",
+              "RelativeToolTip": "12pract\\ThemeHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T19:13:09.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "12pract.dll.config",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\bin\\Debug\\net8.0-windows\\12pract.dll.config",
+              "RelativeDocumentMoniker": "12pract\\bin\\Debug\\net8.0-windows\\12pract.dll.config",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\bin\\Debug\\net8.0-windows\\12pract.dll.config",
+              "RelativeToolTip": "12pract\\bin\\Debug\\net8.0-windows\\12pract.dll.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-18T19:22:24.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LightTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\LightTheme.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\LightTheme.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\LightTheme.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\LightTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:48:07.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\DarkTheme.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\DarkTheme.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:45:27.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Properties\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "12pract\\Properties\\Settings.Designer.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Properties\\Settings.Designer.cs",
+              "RelativeToolTip": "12pract\\Properties\\Settings.Designer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:49:26.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\RegisterPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "12pract\\Katalog\\RegisterPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:48:32.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\App.xaml",
+              "RelativeDocumentMoniker": "12pract\\App.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\App.xaml",
+              "RelativeToolTip": "12pract\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:42:35.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "12pract\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\MainWindow.xaml.cs",
+              "RelativeToolTip": "12pract\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:50:51.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\RegisterPage.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\RegisterPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:48:25.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DoctorMainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\DoctorMainPage.xaml.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\DoctorMainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\DoctorMainPage.xaml.cs",
+              "RelativeToolTip": "12pract\\Katalog\\DoctorMainPage.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwLMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:47:49.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\Login.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\Login.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\Login.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:48:07.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\Login.xaml.cs",
+              "RelativeToolTip": "12pract\\Katalog\\Login.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:48:13.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DoctorMainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\DoctorMainPage.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\DoctorMainPage.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\DoctorMainPage.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\DoctorMainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:45:42.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreatePatientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\CreatePatientPage.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\CreatePatientPage.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\CreatePatientPage.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\CreatePatientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:45:17.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "12pract\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\MainWindow.xaml",
+              "RelativeToolTip": "12pract\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:50:26.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "12pract.csproj",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\12pract.csproj",
+              "RelativeDocumentMoniker": "12pract\\12pract.csproj",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\12pract.csproj",
+              "RelativeToolTip": "12pract\\12pract.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-18T18:41:40.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\App.config",
+              "RelativeDocumentMoniker": "12pract\\App.config",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\App.config",
+              "RelativeToolTip": "12pract\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-18T18:48:54.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreatePatientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\CreatePatientPage.xaml.cs",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\CreatePatientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\CreatePatientPage.xaml.cs",
+              "RelativeToolTip": "12pract\\Katalog\\CreatePatientPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:45:55.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\Colors.xaml",
+              "RelativeDocumentMoniker": "12pract\\Katalog\\Colors.xaml",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Katalog\\Colors.xaml",
+              "RelativeToolTip": "12pract\\Katalog\\Colors.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T18:45:12.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "12pract\\Properties\\Settings.settings",
+              "ToolTip": "C:\\Users\\zelen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\\u0422\u0420\u041F\u041E\\12pract\\12pract\\Properties\\Settings.settings",
+              "RelativeToolTip": "12pract\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2026-02-18T18:49:31.037Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

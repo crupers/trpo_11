@@ -1,0 +1,17 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="BackgroundColor" Color="#F0F0F0"/>
+    <SolidColorBrush x:Key="WindowBackground" Color="#F5FAFB"/>
+    <SolidColorBrush x:Key="PageBackground" Color="White"/>
+    <SolidColorBrush x:Key="TextColor" Color="Black"/>
+    <SolidColorBrush x:Key="ButtonBackground" Color="#0078D4"/>
+    <SolidColorBrush x:Key="ButtonForeground" Color="White"/>
+    
+    
+    
+    
+    <SolidColorBrush x:Key="StackPanelsss" Color="#FFFF"/>
+    <SolidColorBrush x:Key="podpis" Color="#2E3B4E"/>
+    <SolidColorBrush x:Key="osnovText" Color="#444B54"/>
+    <SolidColorBrush x:Key="buttons"  Color="#33B8B1"/>
+</ResourceDictionary>

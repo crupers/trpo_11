@@ -1,0 +1,16 @@
+{
+  "id": "15950637",
+  "lastName": "f",
+  "name": "fdfewf",
+  "middleName": "r",
+  "birthday": "28.01.2026",
+  "phoneNumber": "fwe",
+  "appointmentStories": [
+    {
+      "date": "12.02.2026",
+      "doctorId": "62045",
+      "diagnosis": "\u043F\u0447\u043F\u0447\u043F\u0447\u043F",
+      "recommendations": "\u0430\u0446\u0443\u0430\u0446\u0443\u0430\u0446\u0443\u0430\u0446\u0443\u0430\u0446\u0443\u0430\u0446\u0430\u0443\u0446\u0430\u0446\u0443"
+    }
+  ]
+}
